@@ -1,0 +1,17 @@
+.Nav {
+  background-color: orange;
+  padding: .5rem;
+  margin-bottom: .5rem;
+}
+
+.Nav .navbar-brand {
+  font-weight: bold;
+}
+
+.Nav .nav-link {
+  margin: 0 1rem;
+}
+
+.Nav .nav-link:hover {
+  text-decoration: underline;
+}
