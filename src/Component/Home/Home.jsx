@@ -1,6 +1,5 @@
 import React from 'react'
 import './Home.scss'
-import Nav from "../Nav/Nav"
 
 export default function Home() {
   return (
